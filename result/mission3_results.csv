@@ -1,0 +1,8 @@
+workload,mode,workers,trials,mean_wall_s,stdev_wall_s,min_wall_s,max_wall_s,mean_proc_cpu_s,checksum,speedup_vs_seq
+"CPU-heavy (4 x 2,000,000 iters)",sequential,1,5,0.492,0.00187,0.48928,0.49356,0.49196,384000588,1.0
+"CPU-heavy (4 x 2,000,000 iters)",threading,4,5,0.49489,0.00146,0.49314,0.49669,0.49548,384000588,0.994
+"CPU-heavy (4 x 2,000,000 iters)",multiprocessing,4,5,0.29023,0.03028,0.23753,0.31058,0.01127,384000588,1.695
+"CPU-tiny (4 x 1,000 iters)",sequential,1,5,0.00039,2e-05,0.00036,0.00041,0.00038,191468,1.0
+"CPU-tiny (4 x 1,000 iters)",threading,4,5,0.00063,5e-05,0.00059,0.00072,0.00069,191468,0.619
+IO-wait (4 x 0.15s sleep),sequential,1,5,0.61591,0.00149,0.61442,0.61828,0.00021,4,1.0
+IO-wait (4 x 0.15s sleep),threading,4,5,0.1545,0.00181,0.15183,0.15587,0.00143,4,3.986

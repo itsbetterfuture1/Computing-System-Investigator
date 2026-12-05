@@ -1,0 +1,14 @@
+Environment: local | Logical CPUs visible to Python: 8
+Workers per concurrent run: 4 | Trials per condition: 5
+
+Workload                         | Mode            | Mean Wall (s) | Stdev (s) | Proc CPU (s) | Speedup
+-------------------------------------------------------------------------------------------------------
+CPU-heavy (4 x 2,000,000 iters)  | sequential      |       0.49259 |   0.00124 |      0.49223 |  1.000x
+CPU-heavy (4 x 2,000,000 iters)  | threading       |       0.50228 |   0.01042 |      0.49751 |  0.981x
+CPU-heavy (4 x 2,000,000 iters)  | multiprocessing |       0.19211 |   0.01712 |      0.01065 |  2.564x
+CPU-tiny (4 x 1,000 iters)       | sequential      |       0.00021 |   0.00001 |      0.00021 |  1.000x
+CPU-tiny (4 x 1,000 iters)       | threading       |       0.00042 |   0.00004 |      0.00043 |  0.500x
+IO-wait (4 x 0.15s sleep)        | sequential      |       0.61667 |   0.00382 |      0.00019 |  1.000x
+IO-wait (4 x 0.15s sleep)        | threading       |       0.15558 |   0.00013 |      0.00098 |  3.964x
+
+Saved detailed results to: mission3_results.csv

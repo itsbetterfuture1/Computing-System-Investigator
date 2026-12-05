@@ -1,0 +1,43 @@
+=== STAGE: BEFORE PROCESS LAUNCH ===
+vm.swapusage: total = 2048.00M  used = 1664.56M  free = 383.44M  (encrypted)
+loadavg: (1.451171875, 1.60888671875, 1.685546875)
+Pages free:                                3817.
+Pages active:                            102820.
+Pages inactive:                           93406.
+Pages occupied by compressor:            189364.
+Pageins:                               36041297.
+Pageouts:                               1091014.
+
+=== STAGE: DURING & AFTER (via /usr/bin/time -l) ===
+[BEFORE] user_cpu=0.0227s, sys_cpu=0.0124s, max_rss=10.91 MB, minflt=1782, majflt=95, ctx_sw=(vol:85, invol:24), load_1m=1.45, vm_pages(free:3714, active:103153, comp:189362), disk_avail=30552.07 MB
+[DURING] user_cpu=0.613s, sys_cpu=0.0385s, max_rss=134.14 MB, minflt=9965, majflt=96, ctx_sw=(vol:91, invol:73), load_1m=1.45, vm_pages(free:3967, active:103226, comp:189341), disk_avail=30545.06 MB
+[AFTER] user_cpu=0.6522s, sys_cpu=0.051s, max_rss=134.16 MB, minflt=17368, majflt=96, ctx_sw=(vol:95, invol:73), load_1m=1.74, vm_pages(free:10329, active:101335, comp:189324), disk_avail=30545.06 MB
+Created CSV size: 7.02 MB
+        1.74 real         0.66 user         0.05 sys
+           140673024  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               18469  page reclaims
+                 100  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 102  voluntary context switches
+                  89  involuntary context switches
+          9240121913  instructions retired
+          2244807759  cycles elapsed
+           137119168  peak memory footprint
+
+=== STAGE: ON CLOSING (after process exit & file cleanup) ===
+vm.swapusage: total = 2048.00M  used = 1664.56M  free = 383.44M  (encrypted)
+loadavg: (1.7353515625, 1.6650390625, 1.70458984375)
+Pages free:                               11313.
+Pages active:                            100029.
+Pages inactive:                           97573.
+Pages occupied by compressor:            188117.
+Pageins:                               36041461.
+Pageouts:                               1091021.

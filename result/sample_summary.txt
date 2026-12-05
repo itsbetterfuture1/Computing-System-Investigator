@@ -1,0 +1,4 @@
+Processed rows: 300000
+Average temperature (C): 25.007
+Max temperature (C): 35.000
+Min temperature (C): 15.000

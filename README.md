@@ -1,6 +1,6 @@
 # The Computing Systems Investigator — Project & Artefacts
 
-Local investigation project for **Computing Systems (BSc 1st Semester – Data Science & AI)** conducted on an Apple MacBook Air (M1, 2020) running macOS 15.6.1 (`arm64`) with Python 3.9.6.
+Local investigation project for **Computing Systems (BS 2nd Trimester – Data Science & AI)** conducted on an Apple MacBook Air (M1, 2020) running macOS 15.6.1 (`arm64`) with Python 3.9.6.
 
 ## Files
 
